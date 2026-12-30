@@ -1,9 +1,9 @@
 # 대전 유성구 생활정보 (daejeon-yuseong)
 
-대전광역시 유성구의 생활 정보를 한 장에 모은 정적 사이트입니다. 2026-12-13 **로컬 전용으로 구축·검증**한 뒤, 2026-12-19 2MB 경량화를 거쳐 `seosan-info/daejeon-yuseong` 저장소로 배포했습니다(`https://seosan-info.github.io/daejeon-yuseong/`).
+대전광역시 유성구의 생활 정보를 한 장에 모은 정적 사이트입니다. 2026-12-13 **로컬 전용으로 구축·검증**한 뒤, 2026-12-19 2MB 경량화를 거쳐 `seosan-info/daejeon-yuseong` 저장소로 배포했습니다(`https://today-local.com/daejeon-yuseong/`).
 
-- 주소(배포 시): `https://seosan-info.github.io/daejeon-yuseong/`
-- 기준 템플릿: 대전광역시 사이트 최신본(`https://seosan-info.github.io/daejeon/`, 2026-12-13)
+- 주소(배포 시): `https://today-local.com/daejeon-yuseong/`
+- 기준 템플릿: 대전광역시 사이트 최신본(`https://today-local.com/daejeon/`, 2026-12-13)
   — 대전 서구(`daejeon-seogu`)와 같은 틀을 쓰고 데이터만 유성구로 바꿨습니다.
 - 탭 9개: 🏥 병의원·약국 / 🛒 마트·편의 / 💪 운동·체육 / 🛝 놀이터·키즈 / 🚗 나들이 /
   🎉 축제·공연 / 🎁 내주변할인 / 🚌 버스노선표 / 🔥 실시간핫딜 (맛집·전체 탭 없음)
@@ -41,7 +41,7 @@
 - `🔥 실시간핫딜` 탭은 공용 `hotdeal/deals.json` 을 읽어 가로 리스트형 카드로 렌더(할인율 강조)
 - 동 필터(`.townrow`): 둥근 필(`border-radius:999px`), 가로 1줄 스크롤(`flex-wrap:nowrap; overflow-x:auto`),
   건수 많은 동네 우선, 켜진 동을 다시 누르면 전체
-- 상단 `🏠 대전 통합생활정보` 버튼은 현재 창에서 `https://seosan-info.github.io/daejeon/` 로 이동
+- 상단 `🏠 대전 통합생활정보` 버튼은 현재 창에서 `https://today-local.com/daejeon/` 로 이동
 - 버스·지하철: 유성구청·유성복합터미널 등 거점 칩, TAGO 실시간 도착, 도시철도 1호선 유성구 7개 역 표
 - `sw.js`·`manifest.webmanifest` 로 홈 화면 추가 지원, `?notrack=1`·`navigator.webdriver` 조회수 제외
 - `coupangIntent` / `coupangAppHandoff` 스니펫은 넣지 않았습니다.
